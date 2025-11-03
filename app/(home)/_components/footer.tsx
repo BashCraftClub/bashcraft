@@ -39,8 +39,8 @@ const Footer = () => {
               <ul className="space-y-2">
                 <li>Registry</li>
                 <li>Pricing</li>
-                <li>Sign in ↗</li>
-                <li>Docs ↗</li>
+                 <li><Link href={"/landing"}>Sign in ↗</Link></li>
+                <li><Link href={"https://github.com/BashCraftClub"}>Docs ↗</Link></li>
               </ul>
             </div>
 

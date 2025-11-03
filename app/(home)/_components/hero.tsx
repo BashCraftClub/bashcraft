@@ -15,13 +15,13 @@ export function Hero() {
     <MaxWidthWrapper>
       <div className="flex flex-col items-center justify-center w-full text-center bg-gradient-to-t from-background">
         <AnimationContainer className="flex flex-col items-center justify-center w-full text-center">
-          <button className="group relative grid overflow-hidden rounded-full px-4 py-1 shadow-[0_1000px_0_0_hsl(0_0%_20%)_inset] transition-colors duration-200">
+          {/* <button className="group relative grid overflow-hidden rounded-full px-4 py-1 shadow-[0_1000px_0_0_hsl(0_0%_20%)_inset] transition-colors duration-200">
             <span className="backdrop absolute inset-[1px] rounded-full bg-background transition-colors duration-200 group-hover:bg-background" />
             <span className="h-full w-full blur-md absolute bottom-0 inset-x-0 bg-gradient-to-tr from-background"></span>
             <span className="z-10 py-0.5 text-sm text-neutral-100 flex items-center justify-center gap-1">
               #WeAreHiring
             </span>
-          </button>
+          </button> */}
           <h1 className="text-white text-center py-6 text-5xl font-bold tracking-normal text-balance sm:text-6xl md:text-7xl lg:text-8xl !leading-[1.15] w-full font-heading">
             Welcome to{" "}
             <span className="text-transparent bg-gradient-to-r from-[#40C057] to-green-600 bg-clip-text inline-bloc">
